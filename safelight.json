@@ -1,7 +1,7 @@
 {
   "id": "theme-orange-dashboard",
   "name": "Orange Dashboard Theme",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Near-black theme for Safelight. One orange accent. The grey around the photo stays neutral.",
   "author": "OPGERUIMD97",
   "main": "index.js",

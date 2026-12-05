@@ -64,6 +64,10 @@ html[style*="${MARK}: 1"] ::-webkit-scrollbar-thumb {
 html[style*="${MARK}: 1"] ::-webkit-scrollbar-thumb:hover {
   background-color: #f34c19;
 }
+
+html.sl-row-selected-neutral {
+  --sl-row-selected: var(--color-surface-3) !important;
+}
 `;
 
 export function activate(api) {
@@ -119,6 +123,16 @@ export function activate(api) {
       "--histogram-zone": "rgba(255, 255, 255, 0.05)",
       "--histogram-label": "#bababa",
 
+
+      // Dialogue, notice and menu colours. Safelight 3.2.9 reads these.
+      // Older builds ignore them. Selected rows stay on the preference:
+      // accent at 20%, or surface 3 when Neutral is chosen.
+      "--color-danger": "#C1453C",
+      "--color-warning": "#D9A05B",
+      "--color-scrim": "rgb(0 0 0 / 0.66)",
+      "--shadow-menu": "0 20px 25px -5px rgb(0 0 0 / 0.55), 0 8px 10px -6px rgb(0 0 0 / 0.45)",
+      "--shadow-overlay": "0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.35)",
+      "--sl-row-selected": "color-mix(in oklab, var(--color-accent) 20%, transparent)",
       // Marker read by the chrome stylesheet. Not a colour.
       [MARK]: "1",
 
